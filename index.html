@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Behniya's personal portfolio - beginner front-end developer focused on semantic HTML"
+    />
+    <meta
+      name="keywords"
+      content="portfolio, HTML5, semantic, front-end, beginner developer"
+    />
+    <meta name="author" content="Behniya" />
+    <meta name="theme-color" content="#1a365d" />
+    <title>Behniya | HTML Portfolio</title>
+    <link rel="icon" href="assets/favicon/letter-b.svg" />
+  </head>
+  <body>
+    <!-- ──────────────────────────────────────────────── -->
+    <!--                     header                       -->
+    <!-- ──────────────────────────────────────────────── -->
+    <header>
+      <h1>Behniya Yari</h1>
+      <p>Beginner Front-End Learner | Mastering HTML in 2026</p>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Learning Path</a></li>
+          <li><a href="#media">Media & SVG</a></li>
+          <li><a href="#table">Skills Overview</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-- ──────────────────────────────────────────────── -->
+      <!--                  About Section                   -->
+      <!-- ──────────────────────────────────────────────── -->
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About Me</h2>
+        <figure>
+          <img
+            src="/assets/img/my-picture.jpg"
+            alt="Pixel art illustration of Behniya Yari"
+          />
+          <figcaption>Behniya — January 2026</figcaption>
+        </figure>
+        <p>
+          Hello! I'm Behniya (@thebehniya), just starting my front-end
+          development journey.
+        </p>
+        <p>
+          Currently focused on <strong>HTML5</strong>, accessibility, and clean
+          document structure before moving to CSS.
+        </p>
+        <blockquote>
+          <p>“The best way to predict the future is to create it.”</p>
+          <footer>— Peter Drucker (adapted)</footer>
+        </blockquote>
+        <p>
+          Learning seriously since
+          <time datetime="2026-01-26">January 26, 2026</time>.
+        </p>
+      </section>
+      <!-- ──────────────────────────────────────────────── -->
+      <!--            current skills Section                -->
+      <!-- ──────────────────────────────────────────────── -->
+      <section id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Current Skills</h2>
+        <dl>
+          <dt>Semantic HTML5 :</dt>
+          <dd>
+            Using proper landmarks: header, nav, main, section, article, aside,
+            footer
+          </dd>
+          <dt>Forms & Inputs ;</dt>
+          <dd>
+            All major input types, labels, fieldset, validation attributes
+          </dd>
+          <dt>Media & Graphics :</dt>
+          <dd>img, figure, svg, audio/video embeds, iframe</dd>
+          <dt>Accessibility Basics :</dt>
+          <dd>alt text, aria-label, heading hierarchy, lang attribute</dd>
+        </dl>
+        <p>Overall Progress : <progress value="95" max="100">95%</progress></p>
+        <p>
+          Confidence level :
+          <meter
+            value="0.85"
+            min="0"
+            max="1"
+            low="0.3"
+            high="0.75"
+            optimum="0.9"
+          >
+            Intermediate Beginner
+          </meter>
+        </p>
+      </section>
+      <!-- ──────────────────────────────────────────────── -->
+      <!--                Projects Section                  -->
+      <!-- ──────────────────────────────────────────────── -->
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <article>
+          <h3>First HTML Landing Page</h3>
+          <p>
+            A simple page with header, sections, images from Unsplash, and
+            internal links.
+          </p>
+          <p><a href="https://github.com/thebehniya">View on GitHub</a></p>
+        </article>
+        <article>
+          <h3>This Portfolio Page</h3>
+          <p>
+            Advanced single-page demo using almost every major HTML5 semantic
+            element and feature.
+          </p>
+        </article>
+        <aside>
+          <h4>Quick Tip</h4>
+
+          <p>
+            Always prefer semantic tags over generic <code>div</code> when the
+            content has meaning.
+          </p>
+        </aside>
+      </section>
+      <!-- ──────────────────────────────────────────────── -->
+      <!--                  Journey Section                 -->
+      <!-- ──────────────────────────────────────────────── -->
+      <section id="journey" aria-labelledby="journey-title">
+        <h2 id="journey-title">Learning Journey</h2>
+        <ol reversed>
+          <li>Deep dive into semantic HTML & accessibility — January 2026</li>
+          <li>Built first meaningful single-page site — January 2026</li>
+          <li>Mastered forms, tables, media embeds — January 2026 (goal)</li>
+          <li>Start CSS fundamentals — February 2026 (planned)</li>
+        </ol>
+        <details>
+          <summary>Why start with pure HTML?</summary>
+          Strong structure = better accessibility, SEO, maintainability, and
+          easier styling later.
+        </details>
+      </section>
+      <!-- ──────────────────────────────────────────────── -->
+      <!--                   Media Section                   -->
+      <!-- ──────────────────────────────────────────────── -->
+      <section id="media" aria-labelledby="media-title">
+        <h2 id="media-title">Media & Graphics</h2>
+        <p>
+          "Coded, not captured: The icon below is a pure SVG built directly into
+          the HTML."
+        </p>
+        <figure>
+          <svg
+            width="200"
+            height="70"
+            viewBox="0 0 200 70"
+            aria-label="The.Behniya username badge"
+          >
+            <rect
+              x="5"
+              y="5"
+              width="190"
+              height="60"
+              rx="30"
+              ry="30"
+              fill="#2c5282"
+              stroke="#2a4365"
+              stroke-width="6"
+            />
+
+            <text
+              x="50%"
+              y="55%"
+              font-size="24"
+              font-family="Arial, sans-serif"
+              font-weight="bold"
+              text-anchor="middle"
+              dominant-baseline="middle"
+              fill="white"
+            >
+              The.Behniya
+            </text>
+          </svg>
+
+          <figcaption>"The.Behniya | Capsule SVG Badge"</figcaption>
+        </figure>
+        <iframe
+          width="360"
+          height="215"
+          src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=example"
+          title="Sample embedded video"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+          "
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </section>
+      <!-- ──────────────────────────────────────────────── -->
+      <!--                   Skills Table                   -->
+      <!-- ──────────────────────────────────────────────── -->
+      <section id="table" aria-labelledby="table-title">
+        <h2 id="table-title">Skills Matrix</h2>
+        <table>
+          <caption>
+            Skill Levels — January 2026
+          </caption>
+          <colgroup>
+            <col span="1" style="width: 45%" />
+
+            <col span="1" style="width: 27%" />
+
+            <col span="1" style="width: 28%" />
+          </colgroup>
+          <tr>
+            <th scope="col">Current Level</th>
+            <th scope="col">Target (6 months)</th>
+            <th scope="col">Skills/Topic</th>
+          </tr>
+          <tr>
+            <td>Semantic HTML & Accessibility</td>
+            <td>Advanced</td>
+            <td>Mastered</td>
+          </tr>
+          <tr>
+            <td>HTML Forms & Validation</td>
+            <td>Advanced</td>
+            <td>Mastered</td>
+          </tr>
+          <tr>
+            <td>Media Embedding (svg, video, iframe)</td>
+            <td>Basic</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>GitHub & Version Control Basics</td>
+            <td>Beginner</td>
+            <td>Intermediate</td>
+          </tr>
+        </table>
+      </section>
+      <!-- ──────────────────────────────────────────────── -->
+      <!--                   Contact Form                   -->
+      <!-- ──────────────────────────────────────────────── -->
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Get in Touch</h2>
+        <form action="https://formspree.io/f/your-form-id-here" method="post">
+          <fieldset>
+            <legend>Your Information</legend>
+            <p>
+              <label for="name"
+                >Full Name
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder="Behniya Yari"
+              /></label>
+            </p>
+            <p>
+              <label for="email"
+                >Email <input type="email" id="email" name="email"
+              /></label>
+            </p>
+            <p>
+              <label for="tel"
+                >Phone (optional) <input type="tel" id="tel" name="tel"
+              /></label>
+            </p>
+            <p>
+              <label for="birthdate"
+                >Birth Date <input type="date" id="birthdate" name="birthdate"
+              /></label>
+            </p>
+            <fieldset>
+              <legend>Gender</legend>
+              <label
+                ><input
+                  type="radio"
+                  name="gender"
+                  value="female"
+                  required
+                />Female</label
+              >
+              <label
+                ><input type="radio" name="gender" value="male" />Male</label
+              >
+              <label
+                ><input type="radio" name="gender" value="other" />Other /
+                Prefer not to say</label
+              >
+            </fieldset>
+            <p>
+              <label>Interests (select all that apply) </label><br />
+              <label>
+                <input type="checkbox" name="interests" value="html" />Html
+              </label>
+              <label>
+                <input type="checkbox" name="interests" value="css" />Css
+              </label>
+              <label>
+                <input
+                  type="checkbox"
+                  name="interests"
+                  value="java"
+                />JavaScript (soon!)
+              </label>
+            </p>
+            <p>
+              <label for="msg"
+                >Message<textarea name="msg" id="msg" rows="5"></textarea>
+              </label>
+            </p>
+            <p>
+              <button type="submit">Send Message</button>
+              <button type="reset">Clear Form</button>
+            </p>
+          </fieldset>
+        </form>
+      </section>
+      <!-- ──────────────────────────────────────────────── -->
+      <!--                     FAQ Section                     -->
+      <!-- ──────────────────────────────────────────────── -->
+      <section id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently Asked Questions</h2>
+        <details>
+          <summary>Why only HTML — no CSS yet?</summary>
+          <p>
+            Building strong semantic foundations first makes styling much easier
+            and more meaningful later.
+          </p>
+        </details>
+        <details>
+          <summary>What's next after this page?</summary>
+          <p>
+            Learn CSS layout (flexbox/grid), responsive design, then small
+            JavaScript interactions.
+          </p>
+        </details>
+        <details>
+          <summary>Can I give feedback?</summary>
+          <p>
+            Yes! Share this link on Frontend Mentor Discord or Reddit — I'd love
+            to hear suggestions.
+          </p>
+        </details>
+      </section>
+    </main>
+    <!-- ──────────────────────────────────────────────── -->
+    <!--                      Footer                      -->
+    <!-- ──────────────────────────────────────────────── -->
+    <footer>
+      <hr />
+      © 2026 TheBehniya — Built with pure semantic HTML5
+      <address>
+        Find me on :
+        <a
+          href="https://github.com/thebehniya"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub</a
+        >
+        •
+        <a
+          href="https://x.com/thebehniya"
+          target="_blank"
+          rel="noopener noreferrer"
+          >X (@thebehniya)</a
+        >
+      </address>
+    </footer>
+  </body>
+</html>
